@@ -3,6 +3,7 @@
 # Utilization Report Analyzer for Missing Compliance Checkpoints
 
 A compliance monitoring application designed to analyze Utilization Reports and detect potential missing compliance checkpoints based on learner activity patterns.
+It groups learner activities by Learner ID and Completion Date, calculates daily activity counts, and flags learners when their daily activity exceeds 50. It generates structured Excel reports of flagged users showing individual learner activity, total learning duration per day,
 
 This project supports two execution modes:
 
