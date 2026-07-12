@@ -61,7 +61,7 @@ The analyzer performs the following steps:
 3. Skips learning activities where `Learning activity - Duration` is 0 or less.
 4. Handles `Completion Date` values that may contain `T` by splitting the value into date and time parts.
 5. Groups activity records by `Learner Email Address` and completion date.
-6. Identifies unique learner emails that completed more than 50 valid activities in a single day.
+6. Identifies unique learner emails that completed more than 50 valid activities in a single day. Each suspicious email appears only once in the final output, even if it crossed the threshold on multiple days.
 7. Calculates suspicious rate percentage using:
 
 ```text
